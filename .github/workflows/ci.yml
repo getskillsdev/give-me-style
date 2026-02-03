@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON files
+        run: |
+          echo "Validating plugin.json..."
+          jq empty .claude-plugin/plugin.json
+          echo "Validating marketplace.json..."
+          jq empty .claude-plugin/marketplace.json
+
+      - name: Run tests (if any)
+        run: |
+          if find test -name '*.bats' -type f 2>/dev/null | grep -q .; then
+            sudo apt-get update
+            sudo apt-get install -y bats
+            bats $(find test -name '*.bats' -type f)
+          else
+            echo "No bats tests found - skipping"
+          fi

@@ -1,0 +1,16 @@
+{
+  "name": "give-me-style",
+  "owner": {
+    "name": "getskillsdev",
+    "url": "https://github.com/getskillsdev"
+  },
+  "metadata": {
+    "description": "Build a CSS style guide for your project through guided questions.",
+    "version": "1.0.0"
+  },
+  "plugins": [{
+    "name": "gsd",
+    "source": "./",
+    "description": "Build a CSS style guide for your project through guided questions."
+  }]
+}
