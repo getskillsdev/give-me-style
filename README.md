@@ -1,6 +1,6 @@
-# give-me-style
+# claude-style-guide-wizard
 
-[![CI](https://github.com/getskillsdev/give-me-style/actions/workflows/ci.yml/badge.svg)](https://github.com/getskillsdev/give-me-style/actions/workflows/ci.yml)
+[![CI](https://github.com/getskillsdev/claude-style-guide-wizard/actions/workflows/ci.yml/badge.svg)](https://github.com/getskillsdev/claude-style-guide-wizard/actions/workflows/ci.yml)
 
 Build a CSS style guide for your project through guided questions.
 
@@ -19,14 +19,14 @@ Starting a new project? Inheriting a codebase with inconsistent styling? This pl
 ## Install (quit Claude first)
 
 ```bash
-claude plugin marketplace add getskillsdev/give-me-style
-claude plugin install gsd@give-me-style
+claude plugin marketplace add getskillsdev/claude-style-guide-wizard
+claude plugin install gsd@claude-style-guide-wizard
 ```
 
 ## Usage (in Claude)
 
 ```
-/gsd:give-me-style
+/gsd:style-wizard
 ```
 
 Walks you through 11 steps:
@@ -52,15 +52,15 @@ Creates:
 ## Update (quit Claude first)
 
 ```bash
-claude plugin marketplace update give-me-style
-claude plugin update gsd@give-me-style
+claude plugin marketplace update claude-style-guide-wizard
+claude plugin update gsd@claude-style-guide-wizard
 ```
 
 ## Uninstall (quit Claude first)
 
 ```bash
-claude plugin uninstall gsd@give-me-style
-claude plugin marketplace remove give-me-style
+claude plugin uninstall gsd@claude-style-guide-wizard
+claude plugin marketplace remove claude-style-guide-wizard
 ```
 
 ## Troubleshooting

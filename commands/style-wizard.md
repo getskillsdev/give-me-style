@@ -2,7 +2,7 @@
 allowed-tools: Read, Glob, Write, Edit, AskUserQuestion, WebFetch, Bash
 ---
 
-# /gsd:give-me-style
+# /gsd:style-wizard
 
 Build a CSS style guide for your project through guided questions.
 
