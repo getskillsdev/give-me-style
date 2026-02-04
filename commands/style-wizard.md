@@ -252,6 +252,7 @@ Based on answers, generate:
 
 ```markdown
 ---
+argument-hint: [ls | <topic> | add <type> <name>]
 allowed-tools: Read, Glob, Write, Edit
 ---
 # /style-guide
@@ -297,7 +298,6 @@ style-guide/
 ├── modern-css.md      # :has(), nesting, @layer (if enabled)
 ├── dos-and-donts.md   # Patterns and anti-patterns
 ├── tokens.css         # CSS custom properties
-├── base.css           # Element defaults using tokens
 └── components.css     # Reusable component styles (grows over time)
 ```
 
@@ -406,14 +406,10 @@ Topic files are practical guides with code examples, not just decision records.
   --surface-2: 220 20% 95%;
 }
 
-/* base.css */
+/* Usage example */
 body {
   background: hsl(var(--surface-1));
   color: hsl(var(--text-2));
-}
-
-h1, h2, h3 {
-  color: hsl(var(--text-1));
 }
 
 a {

@@ -1,7 +1,7 @@
 {
   "name": "gsd",
   "description": "Build a CSS style guide for your project through guided questions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "getskillsdev"
   }
